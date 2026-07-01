@@ -127,3 +127,50 @@ footer {
 .whatsapp-float img:hover{
     transform:scale(1.1);
 }
+
+
+.price-posts {
+  padding: 60px 20px;
+  background: #0b0b0b;
+  text-align: center;
+}
+
+.price-posts h2 {
+  color: #ffd700;
+  margin-bottom: 30px;
+  font-size: 28px;
+}
+
+.price-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.price-card {
+  background: #111;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 0 20px rgba(255,215,0,0.15);
+  transition: transform 0.3s ease;
+}
+
+.price-card:hover {
+  transform: scale(1.03);
+}
+
+.price-card img {
+  width: 100%;
+  display: block;
+}
+
+.order-btn {
+  display: block;
+  background: linear-gradient(90deg, #25d366, #128c7e);
+  color: #fff;
+  padding: 14px;
+  text-decoration: none;
+  font-weight: bold;
+}
